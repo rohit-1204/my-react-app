@@ -139,3 +139,9 @@ footer {
   background: #020617;
   margin-top: 50px;
 }
+
+.hero h1 {
+  font-size: 4rem;
+  font-weight: 700;
+  color: #ffffff;
+}

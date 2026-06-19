@@ -11,7 +11,7 @@ function App() {
     <div className="container">
 
       <section className="hero">
-        <h1>Rohit Patil</h1>
+        <h1>Rohit Pathare</h1>
         <h2>DevOps Engineer & Frontend Developer</h2>
         <p>
           AWS • Jenkins • Docker • Linux • Nginx • React • CI/CD
