@@ -7,56 +7,58 @@ import './App.css'
 
 function App() {
   return (
-    <div style={{ padding: '40px', textAlign: 'center' }}>
-      <h1>Rohit Patil</h1>
-      <h2>DevOps Engineer | Frontend Developer</h2>
-
-      <p>
-        Welcome to my DevOps Portfolio
-      </p>
-
-      <hr />
-
-      <h2>Skills</h2>
-      <ul style={{ listStyle: 'none' }}>
-        <li>AWS EC2</li>
-        <li>Jenkins</li>
-        <li>Docker</li>
-        <li>Git & GitHub</li>
-        <li>Linux</li>
-        <li>Nginx</li>
-        <li>React.js</li>
-        <li>Angular</li>
-      </ul>
-
-      <hr />
-
-      <h2>Projects</h2>
-
-      <div>
-        <h3>React CI/CD Pipeline</h3>
+    <div className="container">
+      <header className="hero">
+        <h1>Rohit Patil</h1>
+        <h2>DevOps Engineer | Frontend Developer</h2>
         <p>
-          Built a CI/CD pipeline using GitHub, Jenkins, Nginx and AWS EC2.
+          Passionate about AWS, Jenkins, Docker, Linux, React and CI/CD
+          automation.
         </p>
-      </div>
+      </header>
 
-      <div>
-        <h3>React Portfolio Website</h3>
-        <p>
-          Developed and deployed a React application on AWS EC2.
-        </p>
-      </div>
+      <section className="card">
+        <h2>Skills</h2>
+        <div className="skills">
+          <span>AWS</span>
+          <span>Jenkins</span>
+          <span>Docker</span>
+          <span>Linux</span>
+          <span>Nginx</span>
+          <span>Git</span>
+          <span>GitHub</span>
+          <span>React</span>
+          <span>Angular</span>
+        </div>
+      </section>
 
-      <hr />
+      <section className="card">
+        <h2>Projects</h2>
 
-      <h2>Contact</h2>
+        <div className="project">
+          <h3>React CI/CD Pipeline</h3>
+          <p>
+            Automated build and deployment using GitHub, Jenkins, Nginx and AWS EC2.
+          </p>
+        </div>
 
-      <p>Email: rohit@example.com</p>
-      <p>GitHub: github.com/rohit-1204</p>
+        <div className="project">
+          <h3>Portfolio Website Deployment</h3>
+          <p>
+            Built and deployed a React application with automatic deployments.
+          </p>
+        </div>
+      </section>
 
-      <hr />
+      <section className="card">
+        <h2>Contact</h2>
+        <p>Email: your-email@gmail.com</p>
+        <p>GitHub: github.com/rohit-1204</p>
+      </section>
 
-      <h3>🚀 Deployed Using Jenkins + Nginx + AWS EC2</h3>
+      <footer>
+        🚀 Deployed using Jenkins + Nginx + AWS EC2
+      </footer>
     </div>
   )
 }
